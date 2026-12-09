@@ -1,0 +1,17 @@
+PASTA DE FOTOS DO MANDATO
+
+Aqui ficam as fotos do vereador Petras de 2025 e 2026 usadas no mapa (fotos grandes nesta pasta e miniaturas quadradas em mini/).
+Para incluir outra, coloque o arquivo aqui e registre-o no arquivo data/fotos.js (as instruções estão no começo dele).
+
+Dicas
+- Use fotos do acervo do próprio mandato, com autorização de quem aparece nelas.
+- Diminua as fotos para até 1600 px de largura antes de enviar: o mapa carrega mais rápido no celular.
+- Nomeie os arquivos com a data e o assunto, sem acentos nem espaços:
+  2026-05-28-rua-curitiba.jpg
+- Fotos com data fora de 2025 e 2026 são ignoradas pelo mapa.
+
+Onde a foto aparece
+- Com "proposicao": no ponto da indicação ou da emenda, e dentro do balão dela.
+- Com "lat" e "lon" ou "bairro": no mapa, na ficha do bairro e na ficha da região.
+- Sem lugar: na aba "Cidade toda".
+- Com "retrato: true": ao lado da logo, no topo da página.

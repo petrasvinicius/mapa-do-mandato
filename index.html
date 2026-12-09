@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Petras Vinícius · o mandato no mapa (2026)</title>
+<meta name="description" content="Mapa interativo do trabalho do vereador Petras Vinícius na Câmara Municipal de Mossoró em 2026: indicações por bairro, emendas, leis e homenagens.">
+<meta property="og:title" content="Petras · o mandato no mapa (2026)">
+<meta property="og:description" content="Onde e como o vereador Petras Vinícius trabalhou por Mossoró em 2026: pedidos por bairro, emendas e leis.">
+<meta property="og:image" content="https://petrasvinicius.github.io/mapa-do-mandato/assets/img/compartilhar.png">
+<meta property="og:url" content="https://petrasvinicius.github.io/mapa-do-mandato/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#005cff">
+<link rel="icon" type="image/png" href="assets/img/icone-64.png">
+<link rel="apple-touch-icon" href="assets/img/icone-180.png">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="topo">
+  <div class="marca">
+    <img class="logo" src="assets/img/logo-petras.png" alt="Petras, vereador de Mossoró" width="171" height="48">
+    <div class="tit">
+      <h1>O mandato no mapa</h1>
+      <div class="sub">Câmara Municipal de Mossoró · trabalho de 2026</div>
+    </div>
+    <img class="retrato" id="retrato" alt="" hidden>
+    
+  </div>
+  <div class="kpis" id="kpis"></div>
+</header>
+<div class="faixa" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<main class="layout">
+  <aside class="painel">
+    <button class="alternar" aria-label="Abrir ou recolher o painel"><i></i></button>
+    <nav class="abas">
+      <button data-aba="explorar" class="ativa">Explorar</button>
+      <button data-aba="bairros">Bairros</button>
+      <button data-aba="regioes">Regiões</button>
+      <button data-aba="cidade">Cidade toda</button>
+      <button data-aba="sobre">Como ler</button>
+    </nav>
+    <div class="conteudo" id="painel-conteudo"></div>
+  </aside>
+  <div id="mapa" role="region" aria-label="Mapa de Mossoró"></div>
+</main>
+<div class="lightbox" id="lightbox" hidden>
+  <button class="lb-fechar" aria-label="Fechar">×</button>
+  <button class="lb-ant" aria-label="Foto anterior">‹</button>
+  <figure><img id="lb-img" alt=""><figcaption id="lb-cap"></figcaption></figure>
+  <button class="lb-prox" aria-label="Próxima foto">›</button>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="data/dados.js"></script>
+<script src="data/fotos.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
