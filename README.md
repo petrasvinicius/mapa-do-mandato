@@ -1,6 +1,6 @@
 # Petras Vinícius · o mandato no mapa (2026)
 
-Mapa interativo do trabalho do vereador Petras Vinícius de Sousa na Câmara Municipal de Mossoró em 2026: as 529 indicações (pedidos à Prefeitura) com rua e bairro, as 4 emendas impositivas, as leis aprovadas, os projetos de lei, as homenagens e os requerimentos.
+Mapa interativo do trabalho do vereador Petras Vinícius de Sousa na Câmara Municipal de Mossoró em 2026: 558 proposições, entre elas as 496 indicações (pedidos à Prefeitura) com rua e bairro e as 4 emendas impositivas, organizadas por tema, as leis aprovadas, os projetos de lei, as homenagens e os requerimentos.
 
 Endereço: **https://petrasvinicius.github.io/mapa-do-mandato/**
 
@@ -11,8 +11,7 @@ Site estático, feito com [Leaflet](https://leafletjs.com/) e publicado pelo Git
 - `index.html`: a página
 - `assets/style.css` e `assets/app.js`: visual e funcionamento
 - `data/dados.js`: os dados (objeto `window.DADOS`)
-- `data/fotos.js` e `fotos/`: fotos do mandato de 2025 e 2026, do acervo do próprio mandato (instruções dentro de `data/fotos.js`)
-- `assets/img/`: logo oficial, ícone e imagem de compartilhamento
+- `assets/img/`: logo oficial, retrato, ícone e imagem de compartilhamento
 
 ## Fontes
 
@@ -27,4 +26,4 @@ A linha `og:image` do `index.html` já aponta para `https://petrasvinicius.githu
 
 ## Como ler
 
-Indicação é um pedido formal do vereador à Prefeitura e não a obriga a atender; o mapa não mostra se o pedido foi atendido. As 33 indicações retiradas pelo autor em 04/12/2026 ficam escondidas por padrão. Os pontos ficam na rua citada quando ela foi encontrada no OpenStreetMap; quando não, no centro da localidade.
+Indicação é um pedido formal do vereador à Prefeitura e não a obriga a atender; o mapa não mostra se o pedido foi atendido. Os temas saem da leitura do texto de cada pedido; as 33 indicações que o próprio vereador retirou em 04/12/2026 não entram no mapa. Os pontos ficam na rua citada quando ela foi encontrada no OpenStreetMap; quando não, no centro da localidade.
